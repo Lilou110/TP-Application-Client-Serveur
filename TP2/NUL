@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classement — Scolarité</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Scolarité — application 3-tiers</h1>
+<nav><a href="index.php">Étudiants</a> · <a href="classement.php">Classement</a></nav>
+<p class="info">Page produite par le serveur d'application <strong>vm2</strong>
+(192.168.56.12) — version 1.1</p></header><main>
+<h2>Les 10 meilleures moyennes</h2>
+<table><tr><th>Rang</th><th>Matricule</th><th>Moyenne</th></tr>
+  <tr><td>1</td><td>ESP260018</td><td>15.77</td></tr>
+  <tr><td>2</td><td>VX004750</td><td>15.65</td></tr>
+  <tr><td>3</td><td>VX008654</td><td>15.65</td></tr>
+  <tr><td>4</td><td>VX010407</td><td>15.65</td></tr>
+  <tr><td>5</td><td>VX004167</td><td>15.65</td></tr>
+  <tr><td>6</td><td>VX014311</td><td>15.65</td></tr>
+  <tr><td>7</td><td>VX019771</td><td>15.65</td></tr>
+  <tr><td>8</td><td>VX009824</td><td>15.65</td></tr>
+  <tr><td>9</td><td>VX015284</td><td>15.65</td></tr>
+  <tr><td>10</td><td>VX003584</td><td>15.65</td></tr>
+</table>
+<p class="bilan">Admis : 16 / 20030— calculé par le SGBD en 718 ms</p>
+</main><footer>UCAD · ESP · Département Génie Informatique — TP ACSW</footer></body></html>
